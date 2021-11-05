@@ -1,1 +1,0 @@
-# Návod pro OpenIntranet
